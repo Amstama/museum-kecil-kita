@@ -31,7 +31,7 @@ position:fixed;
 right:14px;
 bottom:65px;
 width:280px;
-height:158px;
+height:200px;
 z-index:4;
 }
 
@@ -170,7 +170,7 @@ const pic=new THREE.Mesh(
 new THREE.PlaneGeometry(3.05,2.4),
 new THREE.MeshBasicMaterial({map:tex})
 );
-pic.position.set(x,2,z-.12);
+pic.position.set(x,2,z+.12);
 scene.add(pic);
 exhibits.push(pic);
 });
@@ -276,7 +276,7 @@ let ytReady=false;
 
 function onYouTubeIframeAPIReady(){
 ytPlayer=new YT.Player("yt",{
-height:"158",
+height:"200",
 width:"280",
 videoId:"rJf2lECik7g",
 playerVars:{
